@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>일일겜랩 게임</title>
+<meta name="description" content="10대 개발자가 AI와 함께 만든 게임을 브라우저에서 바로 해 보세요.">
+<meta name="theme-color" content="#48beff">
+<meta property="og:title" content="일일겜랩 게임">
+<meta property="og:description" content="설치 없이 바로 하는 AI 제작 게임">
+<link rel="icon" href="img/soldier.png">
+<style>
+:root{--ink:#181e34;--sky:#48beff;--sky2:#2fa9ee;--orange:#ff9628;--paper:#fffcf0}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);font:500 18px/1.6 "Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;
+ background:repeating-conic-gradient(from 0deg at 50% 220px,var(--sky) 0 15deg,var(--sky2) 15deg 30deg) fixed}
+main{max-width:1000px;margin:auto;padding:28px 20px 48px}
+header{display:flex;align-items:flex-end;justify-content:center;gap:clamp(8px,3vw,28px);text-align:center}
+header img{width:clamp(76px,17vw,150px);height:auto}
+h1{margin:0 0 6px;font-size:clamp(34px,9vw,72px);line-height:1.1;font-weight:900;color:#fff;-webkit-text-stroke:10px var(--ink);paint-order:stroke fill;letter-spacing:-.02em}
+.lead{margin:18px auto 26px;max-width:34em;text-align:center;font-weight:700;font-size:clamp(17px,4.4vw,21px)}
+#list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
+.game{display:flex;flex-direction:column;background:var(--paper);border:5px solid var(--ink);border-radius:26px;overflow:hidden;color:inherit;text-decoration:none;box-shadow:0 8px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.game:hover{transform:translateY(-3px);box-shadow:0 11px 0 var(--ink)}
+.game:active{transform:translateY(6px);box-shadow:0 2px 0 var(--ink)}
+.game:only-child{max-width:640px;width:100%;margin:auto}
+a:focus-visible{outline:5px solid #fff;outline-offset:4px}
+.game img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-bottom:5px solid var(--ink)}
+.game div{padding:18px 20px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
+h2{margin:0;font-size:27px;font-weight:900;line-height:1.25}
+.game p{margin:0 0 12px}
+.go{margin-top:auto;padding:12px;border:4px solid var(--ink);border-radius:16px;background:var(--orange);font-weight:900;font-size:21px;text-align:center}
+.ask{margin:36px auto 0;max-width:640px;padding:20px 22px;background:var(--ink);color:#fff;border-radius:22px;text-align:center}
+.ask a{color:#ffd24a;font-weight:800}
+.note{margin:20px auto 0;max-width:640px;text-align:center;font-size:15px;font-weight:600}
+@media (prefers-reduced-motion:reduce){.game{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<header><img src="img/soldier.png" alt="" width="420" height="516"><h1>일일겜랩<br>게임</h1><img src="img/robot.png" alt="" width="400" height="474"></header>
+<p class="lead">10대 개발자가 AI와 함께 만든 게임이에요. 설치 없이 바로 할 수 있어요.</p>
+<div id="list"></div>
+<p class="ask">해 보니 재미있었나요? <a href="https://www.youtube.com/@11gamelab" target="_blank" rel="noopener">유튜브 일일겜랩</a> 댓글로 알려 주세요. 조언을 골라 게임에 넣을게요.</p>
+<p class="note">게임 기록은 지금 쓰는 브라우저에만 저장돼요.</p>
+</main>
+<script src="games.js"></script>
+<script>
+const list = document.getElementById("list");
+for (const g of GAMES) {
+  const a = document.createElement("a"); a.className = "game"; a.href = g.link;
+  const img = document.createElement("img"); img.src = g.image; img.alt = "";
+  const box = document.createElement("div"), h = document.createElement("h2"), p = document.createElement("p"), go = document.createElement("span");
+  h.textContent = g.name; p.textContent = g.text; go.className = "go"; go.textContent = "플레이하기";
+  box.append(h, p, go); a.append(img, box); list.append(a);
+}
+</script>
+</body>
+</html>
