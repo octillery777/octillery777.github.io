@@ -31,6 +31,7 @@
     },
     {
      "id": "05_true_3d",
+     "n": 5,
      "name": "진짜 3D",
      "date": "2026-11-18",
      "changes": [
@@ -45,6 +46,7 @@
     },
     {
      "id": "06_3d_deleted",
+     "n": 6,
      "name": "3D 삭제",
      "date": "2026-11-18",
      "changes": [
@@ -59,6 +61,7 @@
     },
     {
      "id": "07_3d_again",
+     "n": 7,
      "name": "다시 3D",
      "date": "2026-11-18",
      "changes": [
@@ -73,6 +76,7 @@
     },
     {
      "id": "08_ai_test_before",
+     "n": 8,
      "name": "AI 테스트 전",
      "date": "2026-11-19",
      "changes": [
@@ -86,6 +90,7 @@
     },
     {
      "id": "09_ai_test_after",
+     "n": 9,
      "name": "AI 테스트 후",
      "date": "2026-11-19",
      "changes": [
@@ -232,7 +237,17 @@
      "video": null
     }
    },
-   "next": "ep03"
+   "queue": [
+    "ep03",
+    "ep04",
+    "ep05",
+    "ep06",
+    "ep07",
+    "ep08",
+    "ep09",
+    "ep10",
+    "ep11"
+   ]
   }
  ]
 }

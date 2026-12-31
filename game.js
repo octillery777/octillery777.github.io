@@ -7,6 +7,7 @@ function pick() {
   return game.versions.find(v => v.id === id) || (ep && game.versions.find(v => v.id === ep.versions[0])) || newest(game);
 }
 
+const soonText = v => game.episodes[epOf(v)].publish_at ? `출시 예정 · ${due(game, epOf(v))} 공개` : "출시 예정";
 const groupOf = v => epOf(v) || v.id;
 const go = v => { if (v !== now) { history.pushState(null, "", link(game, v)); show(v); } };
 function choice(cls, v, ...inside) {                       // a real link, so it can also be opened in a new tab
@@ -17,18 +18,18 @@ function choice(cls, v, ...inside) {                       // a real link, so it
 const center = (box, a) => { if (a) box.scrollLeft += a.getBoundingClientRect().left + a.offsetWidth / 2 - box.getBoundingClientRect().left - box.clientWidth / 2; };
 
 function days() {                                          // first row: one entry for every day
-  const line = $("line"); line.hidden = game.versions.length < 2; let last;
+  const line = $("line"); line.replaceChildren(); line.hidden = game.versions.length < 2; let last;
   for (const v of game.versions) {
     if (groupOf(v) === last) continue; last = groupOf(v);
     const e = game.episodes[epOf(v)], a = choice("day", v, e ? `${e.day}일차` : v.name); a.dataset.day = last;
-    if (v.locked) { a.classList.add("locked"); a.title = "출시 예정"; a.setAttribute("aria-label", `${e.day}일차, 출시 예정`); }
+    if (v.locked) { a.classList.add("locked"); const t = soonText(v); a.title = t; a.setAttribute("aria-label", `${e.day}일차, ${t}`); }
     if (e?.video) { a.classList.add("aired"); a.title = "영상이 나온 날"; }
     line.append(a);
   }
 }
 
 function tabs(v) {                                         // second row: the versions of that day
-  $("tabs").replaceChildren(...game.versions.filter(x => groupOf(x) === groupOf(v)).map(x => { const a = choice("ver", x, x.locked ? "출시 예정" : x.name || game.title); a.dataset.v = x.id; a.setAttribute("aria-current", x === v); return a; }));
+  $("tabs").replaceChildren(...game.versions.filter(x => groupOf(x) === groupOf(v)).map(x => { const a = choice("ver", x, x.locked ? soonText(x) : x.name || game.title); a.dataset.v = x.id; a.setAttribute("aria-current", x === v); return a; }));
   $("date").textContent = dots(v.date) + (game.versions.length > 1 && isOpen(v) && v === newest(game) ? " · 최신" : "");
   for (const d of document.querySelectorAll(".day")) d.setAttribute("aria-current", d.dataset.day === groupOf(v));
   center($("line"), document.querySelector('.day[aria-current="true"]')); center($("tabs"), document.querySelector('.ver[aria-current="true"]'));
@@ -53,7 +54,9 @@ function film(v) {
 function locked(v) {                                       // no game and no hint about it until the video is public
   const s = $("screen"), box = el("div", "soonbox"), row = el("div", "row"), n = newest(game), day = `${game.episodes[epOf(v)].day}일차`;
   s.className = "screen shut"; s.querySelector("iframe")?.remove();
-  box.append(lockIcon(), el("p", "when", day), el("h2", "", "출시 예정"), el("p", "", "유튜브 영상이 올라가면 바로 플레이할 수 있어요."));
+  box.append(lockIcon(), el("p", "when", day), el("h2", "", soonText(v)));
+  if (game.episodes[epOf(v)].publish_at) { const p = el("p", "", "열릴 때까지 "); p.append(countdown(game, epOf(v))); box.append(p, el("p", "", "시간이 되면 이 화면이 바로 게임으로 바뀌어요.")); }
+  else box.append(el("p", "", "유튜브 영상이 올라가면 바로 플레이할 수 있어요."));
   if (isOpen(n)) row.append(choice("ghost", n, "지금 되는 버전 하기"));
   const y = el("a", "ghost", "유튜브 ↗"); y.href = "https://www.youtube.com/@11gamelab"; y.target = "_blank"; y.rel = "noopener"; row.append(y);
   box.append(row); s.append(box); document.title = [`${day} 출시 예정`, game.title, "일일겜랩"].join(" · "); scrollTo(0, 0);
@@ -98,4 +101,8 @@ games().then(G => {
   game = G.find(g => g.id === Q().get("game")) || (Q().get("game") ? null : G[0]);
   if (!game) { $("msg").textContent = "그 게임을 찾지 못했어요. 게임 목록에서 골라 주세요."; $("copy").hidden = true; return; }
   $("name").textContent = game.title; $("msg").hidden = true; $("page").hidden = false; days(); show(pick());
+  watch(G, () => {                                         // a game that is being played goes on; a locked page turns into the game
+    days(); if (game.versions.includes(now)) tabs(now); else show(pick());
+    say("새 버전이 열렸어요.");
+  });
 }).catch(() => { $("msg").textContent = "게임을 불러오지 못했어요. 새로고침해 주세요."; });

@@ -113,7 +113,9 @@ html:has(.play){scroll-padding-top:0}
 .screen.shut{display:grid;place-items:center;width:100%;height:var(--h);aspect-ratio:auto}
 .soonbox{padding:24px;text-align:center;color:var(--soft)}
 .soonbox .lock{display:block;margin:0 auto 14px;color:var(--orange)}
-.soonbox h2{margin:2px 0 8px;color:var(--text);font-size:28px;font-weight:800;letter-spacing:-.03em}
+.soonbox h2{text-wrap:balance;margin:2px 0 8px;color:var(--text);font-size:28px;font-weight:800;letter-spacing:-.03em}
+.left{color:var(--orange);font-weight:700;font-variant-numeric:tabular-nums}
+.soonbox .left{font-size:22px}
 .soonbox .row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}
 .exit{display:none}
 .filled{overflow:hidden}
