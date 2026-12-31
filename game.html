@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>일일겜랩 게임</title>
+<meta name="description" content="게임이 만들어진 순서대로, 원하는 버전을 골라 바로 해 보세요.">
+<meta name="theme-color" content="#0c1120">
+<link rel="icon" href="img/soldier.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap top"><a href="./">← 게임 목록</a><h1 id="name"></h1></header>
+<main>
+<p class="msg" id="msg">게임을 불러오는 중이에요.</p>
+<div id="page" hidden>
+<nav class="line" id="line" aria-label="버전 고르기"></nav>
+<section class="stage" aria-label="게임">
+<div class="screen" id="screen"><p class="wait">게임을 불러오는 중이에요.</p></div>
+<button class="exit" id="exit" type="button">전체화면 끝내기</button>
+<div class="bar"><button class="btn" id="full" type="button">전체화면</button></div>
+</section>
+<div class="wrap about">
+<section class="box" id="film" aria-labelledby="filmh"><h2 id="filmh">이 버전의 영상</h2><div id="video"></div></section>
+<section class="box" aria-labelledby="newsh"><h2 id="newsh"></h2><p class="when" id="when"></p><ul id="news"></ul></section>
+</div>
+</div>
+</main>
+<footer class="wrap">
+<p>옛 버전은 그때 모습 그대로라서 버그가 있을 수 있어요.</p>
+<p>게임 기록은 지금 쓰는 브라우저에만, 버전마다 따로 저장돼요.</p>
+</footer>
+<script src="game.js"></script>
+</body>
+</html>
