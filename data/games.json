@@ -4,65 +4,30 @@
   {
    "id": "merge-kingdoms",
    "title": "Merge Kingdoms",
-   "text": "병사를 합쳐 군대를 키우고, 거대한 왕을 쓰러뜨리세요.",
-   "image": "img/merge-kingdoms.jpg",
-   "latest": "15_latest",
+   "text": "똑같은 병사를 합쳐 군대를 키우고, 적과 싸우세요.",
+   "image": "img/versions/merge-kingdoms/07_3d_again.jpg",
+   "latest": "07_3d_again",
    "versions": [
     {
-     "id": "01_first",
-     "name": "첫 버전",
-     "date": "2026-11-16",
-     "changes": [
-      "AI와 함께 만든 첫 버전. 가로 화면 게임이에요.",
-      "83분 뒤에 세로 게임으로 갈아엎었어요."
-     ],
-     "shape": "wide",
+     "id": "ep09",
+     "locked": true,
      "episodes": [
       "ep09"
-     ],
-     "url": "games/merge-kingdoms/01_first/index.html?lang=ko"
+     ]
     },
     {
-     "id": "02_portrait",
-     "name": "세로 게임",
-     "date": "2026-11-16",
-     "changes": [
-      "휴대폰을 돌리지 않아도 되게 세로로 다시 만들었어요.",
-      "싸우기 전까지 적이 누구인지 안 보여요."
-     ],
-     "shape": "tall",
-     "episodes": [
-      "ep09"
-     ],
-     "url": "games/merge-kingdoms/02_portrait/index.html?lang=ko"
-    },
-    {
-     "id": "03_color_evolution",
-     "name": "30단계 색 진화",
-     "date": "2026-11-17",
-     "changes": [
-      "병사 둘을 합치면 한 단계 올라가요. 모두 30단계예요.",
-      "단계가 오르면 파랑, 노랑, 초록, 주황, 빨강, 검정으로 색이 바뀌어요."
-     ],
-     "shape": "tall",
+     "id": "ep10",
+     "locked": true,
      "episodes": [
       "ep10"
-     ],
-     "url": "games/merge-kingdoms/03_color_evolution/index.html?lang=ko"
+     ]
     },
     {
-     "id": "04_castle_battle",
-     "name": "성 전투",
-     "date": "2026-11-18",
-     "changes": [
-      "전투를 시작하면 땅이 비스듬히 돌아가요.",
-      "양쪽에 성이 생겼어요."
-     ],
-     "shape": "tall",
+     "id": "ep11",
+     "locked": true,
      "episodes": [
       "ep11"
-     ],
-     "url": "games/merge-kingdoms/04_castle_battle/index.html?lang=ko"
+     ]
     },
     {
      "id": "05_true_3d",
@@ -107,135 +72,74 @@
      "url": "games/merge-kingdoms/07_3d_again/index.html?lang=ko"
     },
     {
-     "id": "08_ai_test_before",
-     "name": "AI 테스트 전",
-     "date": "2026-11-19",
-     "changes": [
-      "AI에게 게임을 시켜 보고 성적표를 받은 버전이에요."
-     ],
-     "shape": "tall",
+     "id": "ep02",
+     "locked": true,
      "episodes": [
       "ep02"
-     ],
-     "url": "games/merge-kingdoms/08_ai_test_before/index.html?lang=ko"
+     ]
     },
     {
-     "id": "09_ai_test_after",
-     "name": "AI 테스트 후",
-     "date": "2026-11-19",
-     "changes": [
-      "AI가 지적한 10개를 한 시간 만에 고쳤어요."
-     ],
-     "shape": "tall",
-     "episodes": [
-      "ep02"
-     ],
-     "url": "games/merge-kingdoms/09_ai_test_after/index.html?lang=ko"
-    },
-    {
-     "id": "10_arena",
-     "name": "아레나",
-     "date": "2026-11-20",
-     "changes": [
-      "다른 군대와 겨루는 아레나가 생겼어요.",
-      "이기면 트로피가 오르고 순위가 바뀌어요."
-     ],
-     "shape": "tall",
+     "id": "ep03",
+     "locked": true,
      "episodes": [
       "ep03"
-     ],
-     "url": "games/merge-kingdoms/10_arena/index.html?lang=ko"
+     ]
     },
     {
-     "id": "11_crazygames",
-     "name": "크레이지게임즈 제출판",
-     "date": "2026-11-29",
-     "changes": [
-      "게임 사이트 크레이지게임즈에 내려고 다듬은 버전이에요."
-     ],
-     "shape": "tall",
+     "id": "ep04",
+     "locked": true,
      "episodes": [
       "ep04"
-     ],
-     "url": "games/merge-kingdoms/11_crazygames/index.html?lang=ko"
+     ]
     },
     {
-     "id": "12_v2_rebuild",
-     "name": "v2 재제작",
-     "date": "2026-12-05",
-     "changes": [
-      "그림과 소리를 통째로 새로 만들었어요.",
-      "말을 탄 기사가 나와요."
-     ],
-     "shape": "tall",
+     "id": "ep05",
+     "locked": true,
      "episodes": [
       "ep05"
-     ],
-     "url": "games/merge-kingdoms/12_v2_rebuild/index.html?lang=ko"
+     ]
     },
     {
-     "id": "13_merge_kingdoms",
-     "name": "Merge Kingdoms",
-     "date": "2026-12-16",
-     "changes": [
-      "이름이 Merge Kingdoms로 바뀌었어요.",
-      "왕국은 6개, 스테이지는 300개. 왕국 끝마다 거대한 왕이 나와요."
-     ],
-     "shape": "tall",
+     "id": "ep06",
+     "locked": true,
      "episodes": [
       "ep06"
-     ],
-     "url": "games/merge-kingdoms/13_merge_kingdoms/index.html?lang=ko"
+     ]
     },
     {
-     "id": "14_skills",
-     "name": "스킬",
-     "date": "2026-12-22",
-     "changes": [
-      "버튼 하나로 쓰는 필살기가 생겼어요.",
-      "왕을 쓰러뜨리면 색종이가 터져요."
-     ],
-     "shape": "tall",
+     "id": "ep07",
+     "locked": true,
      "episodes": [
       "ep07"
-     ],
-     "url": "games/merge-kingdoms/14_skills/index.html?lang=ko"
+     ]
     },
     {
-     "id": "15_latest",
-     "name": "최신 버전",
-     "date": "2026-12-24",
-     "changes": [
-      "눈이 내리고 왕국 지도가 생겼어요.",
-      "병사를 누르면 인사해요."
-     ],
-     "shape": "tall",
+     "id": "ep08",
+     "locked": true,
      "episodes": [
       "ep08"
-     ],
-     "url": "games/merge-kingdoms/15_latest/index.html?lang=ko"
+     ]
     }
    ],
    "episodes": {
     "ep09": {
      "day": 1,
      "versions": [
-      "01_first",
-      "02_portrait"
+      "ep09"
      ],
      "video": null
     },
     "ep10": {
      "day": 2,
      "versions": [
-      "03_color_evolution"
+      "ep10"
      ],
      "video": null
     },
     "ep11": {
      "day": 3,
      "versions": [
-      "04_castle_battle"
+      "ep11"
      ],
      "video": null
     },
@@ -256,54 +160,54 @@
     "ep02": {
      "day": 5,
      "versions": [
-      "08_ai_test_before",
-      "09_ai_test_after"
+      "ep02"
      ],
      "video": null
     },
     "ep03": {
      "day": 6,
      "versions": [
-      "10_arena"
+      "ep03"
      ],
      "video": null
     },
     "ep04": {
      "day": 7,
      "versions": [
-      "11_crazygames"
+      "ep04"
      ],
      "video": null
     },
     "ep05": {
      "day": 8,
      "versions": [
-      "12_v2_rebuild"
+      "ep05"
      ],
      "video": null
     },
     "ep06": {
      "day": 9,
      "versions": [
-      "13_merge_kingdoms"
+      "ep06"
      ],
      "video": null
     },
     "ep07": {
      "day": 10,
      "versions": [
-      "14_skills"
+      "ep07"
      ],
      "video": null
     },
     "ep08": {
      "day": 11,
      "versions": [
-      "15_latest"
+      "ep08"
      ],
      "video": null
     }
-   }
+   },
+   "next": "ep02"
   }
  ]
 }

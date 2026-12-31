@@ -5,31 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>일일겜랩 게임</title>
 <meta name="description" content="게임이 만들어진 순서대로, 원하는 버전을 골라 바로 해 보세요.">
-<meta name="theme-color" content="#0c1120">
+<meta name="theme-color" content="#0d0f11">
 <link rel="icon" href="img/soldier.png">
+<link rel="preload" href="fonts/site.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header class="wrap top"><a href="./">← 게임 목록</a><h1 id="name"></h1></header>
+<body class="play">
+<header class="row1" id="top"><a class="back" href="./" aria-label="게임 목록">←<span> 게임 목록</span></a><h1 id="name"></h1><nav class="line" id="line" aria-label="날짜 고르기"></nav><button class="ghost" id="copy" type="button">링크 복사</button></header>
 <main>
 <p class="msg" id="msg">게임을 불러오는 중이에요.</p>
 <div id="page" hidden>
-<nav class="line" id="line" aria-label="버전 고르기"></nav>
+<div class="row2"><nav class="tabs" id="tabs" aria-label="이날의 버전 고르기"></nav><span class="when" id="date"></span><button class="full" id="full" type="button">전체 화면</button></div>
 <section class="stage" aria-label="게임">
 <div class="screen" id="screen"><p class="wait">게임을 불러오는 중이에요.</p></div>
-<button class="exit" id="exit" type="button">전체화면 끝내기</button>
-<div class="bar"><button class="btn" id="full" type="button">전체화면</button></div>
+<button class="exit" id="exit" type="button">전체 화면 끝내기</button>
 </section>
-<div class="wrap about">
+<button class="more" id="more" type="button"></button>
+<div class="wrap about" id="about" tabindex="-1">
+<div class="up"><button class="ghost" id="up" type="button">↑ 게임으로</button></div>
 <section class="box" id="film" aria-labelledby="filmh"><h2 id="filmh">이 버전의 영상</h2><div id="video"></div></section>
 <section class="box" aria-labelledby="newsh"><h2 id="newsh"></h2><p class="when" id="when"></p><ul id="news"></ul></section>
 </div>
 </div>
 </main>
-<footer class="wrap">
+<footer class="wrap foot">
 <p>옛 버전은 그때 모습 그대로라서 버그가 있을 수 있어요.</p>
 <p>게임 기록은 지금 쓰는 브라우저에만, 버전마다 따로 저장돼요.</p>
 </footer>
+<p class="toast" id="toast" role="status"></p>
+<script src="common.js"></script>
 <script src="game.js"></script>
 </body>
 </html>

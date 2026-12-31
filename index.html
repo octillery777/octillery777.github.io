@@ -5,25 +5,33 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>일일겜랩 게임</title>
 <meta name="description" content="10대 개발자가 AI와 함께 만든 게임을 브라우저에서 바로 해 보세요.">
-<meta name="theme-color" content="#0c1120">
+<meta name="theme-color" content="#0d0f11">
 <meta property="og:title" content="일일겜랩 게임">
 <meta property="og:description" content="설치 없이 바로 하는 AI 제작 게임">
 <link rel="icon" href="img/soldier.png">
+<link rel="preload" href="fonts/site.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="hero"><div class="wrap">
-<div><h1>일일겜랩 게임</h1><p>10대 개발자가 AI와 함께 만든 게임이에요. 설치 없이 바로 할 수 있어요.</p></div>
+<header class="wrap top"><a class="brand" href="./">일일겜랩 <small>AI GAME LAB</small></a><a class="out" href="https://www.youtube.com/@11gamelab" target="_blank" rel="noopener">유튜브 ↗</a></header>
+<main>
+<div class="wrap hero">
+<div class="say">
+<h1>AI로 만든 게임, <em>버전마다 해 보세요.</em></h1>
+<p>10대 개발자가 AI와 함께 만들고 있어요. 유튜브 영상에 나온 버전을 설치 없이 바로 할 수 있어요. 새 영상이 올라가면 다음 버전이 열려요.</p>
+</div>
 <div class="cast"><img src="img/soldier.png" alt="" width="420" height="516"><img src="img/robot.png" alt="" width="400" height="474"></div>
-</div></header>
-<main class="wrap">
-<div class="cards" id="cards"></div>
+<dl class="stats" id="stats"></dl>
+</div>
+<nav class="jump" id="jump" aria-label="게임 고르기" hidden><div class="wrap"></div></nav>
+<div id="games"></div>
 <p class="msg" id="msg">게임 목록을 불러오는 중이에요.</p>
 </main>
-<footer class="wrap">
+<footer class="wrap foot">
 <p>만드는 과정은 <a href="https://www.youtube.com/@11gamelab" target="_blank" rel="noopener">유튜브 일일겜랩</a>에서 볼 수 있어요.</p>
 <p>게임 기록은 지금 쓰는 브라우저에만 저장돼요.</p>
 </footer>
+<script src="common.js"></script>
 <script src="gallery.js"></script>
 </body>
 </html>
