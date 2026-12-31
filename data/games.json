@@ -5,8 +5,8 @@
    "id": "merge-kingdoms",
    "title": "Merge Kingdoms",
    "text": "똑같은 병사를 합쳐 군대를 키우고, 적과 싸우세요.",
-   "image": "img/versions/merge-kingdoms/07_3d_again.jpg",
-   "latest": "07_3d_again",
+   "image": "img/versions/merge-kingdoms/09_ai_test_after.jpg",
+   "latest": "09_ai_test_after",
    "versions": [
     {
      "id": "ep09",
@@ -72,11 +72,30 @@
      "url": "games/merge-kingdoms/07_3d_again/index.html?lang=ko"
     },
     {
-     "id": "ep02",
-     "locked": true,
+     "id": "08_ai_test_before",
+     "name": "AI 테스트 전",
+     "date": "2026-11-19",
+     "changes": [
+      "AI에게 게임을 시켜 보고 성적표를 받은 버전이에요."
+     ],
+     "shape": "tall",
      "episodes": [
       "ep02"
-     ]
+     ],
+     "url": "games/merge-kingdoms/08_ai_test_before/index.html?lang=ko"
+    },
+    {
+     "id": "09_ai_test_after",
+     "name": "AI 테스트 후",
+     "date": "2026-11-19",
+     "changes": [
+      "AI가 지적한 10개를 한 시간 만에 고쳤어요."
+     ],
+     "shape": "tall",
+     "episodes": [
+      "ep02"
+     ],
+     "url": "games/merge-kingdoms/09_ai_test_after/index.html?lang=ko"
     },
     {
      "id": "ep03",
@@ -160,9 +179,15 @@
     "ep02": {
      "day": 5,
      "versions": [
-      "ep02"
+      "08_ai_test_before",
+      "09_ai_test_after"
      ],
-     "video": null
+     "video": {
+      "id": "n58dvLrGDIA",
+      "title": "AI가 자기가 그린 게임에 64점 줌 (15살 게임 개발)",
+      "date": "2026-12-31",
+      "thumb": "img/video/n58dvLrGDIA.jpg"
+     }
     },
     "ep03": {
      "day": 6,
@@ -207,7 +232,7 @@
      "video": null
     }
    },
-   "next": "ep02"
+   "next": "ep03"
   }
  ]
 }
