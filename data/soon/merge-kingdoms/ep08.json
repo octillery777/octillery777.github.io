@@ -1,0 +1,25 @@
+{
+ "versions": [
+  {
+   "id": "12_v2_rebuild",
+   "n": 12,
+   "name": "v2 재제작",
+   "date": "2026-12-05",
+   "changes": [
+    "그림과 소리를 통째로 새로 만들었어요.",
+    "말을 탄 기사가 나와요."
+   ],
+   "shape": "tall",
+   "episodes": [
+    "ep08"
+   ],
+   "url": "games/merge-kingdoms/12_v2_rebuild/index.html?lang=ko"
+  }
+ ],
+ "video": {
+  "id": "0YHWAoy9Btc",
+  "title": "말을 의자처럼 타는 기사",
+  "date": "2027-01-09",
+  "thumb": "img/video/0YHWAoy9Btc.jpg"
+ }
+}
