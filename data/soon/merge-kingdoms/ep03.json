@@ -1,0 +1,25 @@
+{
+ "versions": [
+  {
+   "id": "04_castle_battle",
+   "n": 4,
+   "name": "성 전투",
+   "date": "2026-11-18",
+   "changes": [
+    "전투를 시작하면 땅이 비스듬히 돌아가요.",
+    "양쪽에 성이 생겼어요."
+   ],
+   "shape": "tall",
+   "episodes": [
+    "ep03"
+   ],
+   "url": "games/merge-kingdoms/04_castle_battle/index.html?lang=ko"
+  }
+ ],
+ "video": {
+  "id": "TCqfTbIVdjo",
+  "title": "옆에서 보면 사라지는 병사",
+  "date": "2027-01-04",
+  "thumb": "img/video/TCqfTbIVdjo.jpg"
+ }
+}
