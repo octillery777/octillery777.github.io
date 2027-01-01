@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-  <head><script>/* own save data for this version */(()=>{const p="05_true_3d/",s=Storage.prototype;for(const k of["getItem","setItem","removeItem"]){const f=s[k];s[k]=function(n,...a){return f.call(this,p+n,...a)}}})()</script>
+  <head><script>/* own save data for this version */(()=>{const p="01_first/",s=Storage.prototype;for(const k of["getItem","setItem","removeItem"]){const f=s[k];s[k]=function(n,...a){return f.call(this,p+n,...a)}}})()</script>
     <meta charset="UTF-8" />
     <!-- iPad Safari: lock zoom, use full screen incl. notch area, no tap highlight -->
     <meta
@@ -11,9 +11,9 @@
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="format-detection" content="telephone=no" />
-    <meta name="theme-color" content="#e8e0c8" />
-    <meta name="description" content="Merge Arena Tactical - merge, evolve and send your squad into stage battles." />
-    <title>Merge Arena Tactical</title>
+    <meta name="theme-color" content="#0b1220" />
+    <meta name="description" content="Tiny Warlords: Auto Legion - raise a mass legion and crush enemy fortresses." />
+    <title>Tiny Warlords: Auto Legion</title>
     <style>
       html,
       body {
@@ -22,7 +22,7 @@
         width: 100%;
         height: 100%;
         overflow: hidden;
-        background: #e8e0c8;
+        background: #0b1220;
         position: fixed;
         inset: 0;
         touch-action: none;
@@ -33,10 +33,12 @@
         -webkit-tap-highlight-color: transparent;
         -webkit-text-size-adjust: 100%;
       }
-      /* Phaser.Scale.CENTER_BOTH does the centring; no flex here (it would double the offset) */
       #game {
         position: fixed;
         inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
         touch-action: none;
       }
       #game canvas {
@@ -50,16 +52,16 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        color: #6b4a24;
+        color: #e2c275;
         font: 600 18px/1.4 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
         letter-spacing: 0.08em;
         pointer-events: none;
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-D2DbeCTD.js"></script>
+    <script type="module" crossorigin src="./assets/index-BtwPbykz.js"></script>
   </head>
   <body>
-    <div id="boot">LOADING…</div>
+    <div id="boot">RAISING THE LEGION…</div>
     <div id="game"></div>
 
   </body>
