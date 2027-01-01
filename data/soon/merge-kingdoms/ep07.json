@@ -1,0 +1,24 @@
+{
+ "versions": [
+  {
+   "id": "11_crazygames",
+   "n": 11,
+   "name": "크레이지게임즈 제출판",
+   "date": "2026-11-29",
+   "changes": [
+    "게임 사이트 크레이지게임즈에 내려고 다듬은 버전이에요."
+   ],
+   "shape": "tall",
+   "episodes": [
+    "ep07"
+   ],
+   "url": "games/merge-kingdoms/11_crazygames/index.html?lang=ko"
+  }
+ ],
+ "video": {
+  "id": "3_tTONBRSMo",
+  "title": "AI 검사 333개 통과, 결과는 탈락",
+  "date": "2027-01-08",
+  "thumb": "img/video/3_tTONBRSMo.jpg"
+ }
+}
