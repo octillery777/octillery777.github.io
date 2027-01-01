@@ -1,0 +1,55 @@
+{
+ "versions": [
+  {
+   "id": "05_true_3d",
+   "n": 5,
+   "name": "진짜 3D",
+   "date": "2026-11-18",
+   "changes": [
+    "병사, 보스, 성을 모두 3D로 만들었어요.",
+    "이날 태어난 3D 보스는 이 버전에만 있어요."
+   ],
+   "shape": "tall",
+   "episodes": [
+    "ep04"
+   ],
+   "url": "games/merge-kingdoms/05_true_3d/index.html?lang=ko"
+  },
+  {
+   "id": "06_3d_deleted",
+   "n": 6,
+   "name": "3D 삭제",
+   "date": "2026-11-18",
+   "changes": [
+    "3D를 넣은 지 7시간 만에 전부 지웠어요.",
+    "보스와 성벽도 함께 사라졌어요."
+   ],
+   "shape": "tall",
+   "episodes": [
+    "ep04"
+   ],
+   "url": "games/merge-kingdoms/06_3d_deleted/index.html?lang=ko"
+  },
+  {
+   "id": "07_3d_again",
+   "n": 7,
+   "name": "다시 3D",
+   "date": "2026-11-18",
+   "changes": [
+    "87분 만에 다시 3D로 돌아왔어요.",
+    "장난감처럼 생긴 병사가 처음 나왔어요."
+   ],
+   "shape": "tall",
+   "episodes": [
+    "ep04"
+   ],
+   "url": "games/merge-kingdoms/07_3d_again/index.html?lang=ko"
+  }
+ ],
+ "video": {
+  "id": "A3pO36a7e1A",
+  "title": "AI가 만든 보스를 태어난 날 지웠다",
+  "date": "2027-01-05",
+  "thumb": "img/video/A3pO36a7e1A.jpg"
+ }
+}
