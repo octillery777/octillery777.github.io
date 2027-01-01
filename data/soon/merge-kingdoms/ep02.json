@@ -1,0 +1,25 @@
+{
+ "versions": [
+  {
+   "id": "03_color_evolution",
+   "n": 3,
+   "name": "30단계 색 진화",
+   "date": "2026-11-17",
+   "changes": [
+    "병사 둘을 합치면 한 단계 올라가요. 모두 30단계예요.",
+    "단계가 오르면 파랑, 노랑, 초록, 주황, 빨강, 검정으로 색이 바뀌어요."
+   ],
+   "shape": "tall",
+   "episodes": [
+    "ep02"
+   ],
+   "url": "games/merge-kingdoms/03_color_evolution/index.html?lang=ko"
+  }
+ ],
+ "video": {
+  "id": "EufkAwUlyPQ",
+  "title": "이 병사 하나에 5억 명이 필요하다",
+  "date": "2027-01-03",
+  "thumb": "img/video/EufkAwUlyPQ.jpg"
+ }
+}
