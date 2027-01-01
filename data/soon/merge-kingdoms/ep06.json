@@ -1,0 +1,25 @@
+{
+ "versions": [
+  {
+   "id": "10_arena",
+   "n": 10,
+   "name": "아레나",
+   "date": "2026-11-20",
+   "changes": [
+    "다른 군대와 겨루는 아레나가 생겼어요.",
+    "이기면 트로피가 오르고 순위가 바뀌어요."
+   ],
+   "shape": "tall",
+   "episodes": [
+    "ep06"
+   ],
+   "url": "games/merge-kingdoms/10_arena/index.html?lang=ko"
+  }
+ ],
+ "video": {
+  "id": "t5IvDaNWZfg",
+  "title": "유저가 나 혼자인데 3,538등",
+  "date": "2027-01-07",
+  "thumb": "img/video/t5IvDaNWZfg.jpg"
+ }
+}

@@ -1,0 +1,224 @@
+Merge Kingdoms — third-party notices
+====================================
+
+This game bundles the following open-source software and fonts. Their licenses are reproduced below.
+
+1. Phaser 3 (game framework) — MIT License
+------------------------------------------
+The MIT License (MIT)
+
+Copyright (c) 2024 Richard Davey, Phaser Studio Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+2. three.js (3D renderer) — MIT License
+---------------------------------------
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+3. Noto Sans / Noto Sans KR / Noto Sans SC (fonts, subset and bundled) — SIL Open Font License 1.1
+-----------------------------------------------------------------------------------------------
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic) NotoSans-Italic[wdth,wght].ttf: Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+===============================================================================
+Merge Kingdoms v2.0 media (public/media/) — 3D models and textures, all CC0 1.0
+===============================================================================
+Every file below is dedicated to the public domain under Creative Commons Zero
+(CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/). No
+attribution is required; it is given here as a courtesy and as a provenance record.
+
+A. KayKit : Adventurers Character Pack (1.0) — Kay Lousberg (www.kaylousberg.com)
+   Source : https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0
+            (LICENSE.txt: "License: (Creative Commons Zero, CC0)")
+   Used   : media/models/infantry.glb       <- Characters/gltf/Knight.glb
+                 (clips Idle, Running_A, 1H_Melee_Attack_Chop, Hit_A, Death_A, Cheer; 1H_Sword + Round_Shield)
+            media/models/archer.glb         <- Characters/gltf/Rogue_Hooded.glb (1H_Crossbow, Rogue_Cape;
+                 clips Idle, Running_A, 1H_Ranged_Shoot, Hit_A, Death_A, Cheer)
+            media/models/mage.glb           <- Characters/gltf/Mage.glb (2H_Staff, Mage_Hat, Mage_Cape;
+                 clips Idle, Running_A, Spellcast_Shoot, Spellcast_Long, Hit_A, Death_A, Cheer)
+            media/models/cavalry_rider.glb  <- Characters/gltf/Knight.glb (seated: Sit_Chair_Idle / Sit_Chair_Pose,
+                 1H_Melee_Attack_Stab, Hit_A, Death_A, Cheer; rides the procedural horse)
+            All: unused clips / attachments removed, meshopt simplify (ratio 0.7, error 0.8 %), meshopt-compressed
+            with glTF-Transform.
+
+B. KayKit : Medieval Hexagon Pack (1.0) — Kay Lousberg (www.kaylousberg.com)
+   Source : https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0
+            (LICENSE.txt: "License: (Creative Commons Zero, CC0)")
+   Used   : media/models/props.glb  <- Assets/gltf: wall_straight, wall_corner_A_outside,
+            wall_straight_gate, building_tower_A_blue/red, building_castle_blue/red,
+            flag_blue/red, tent, barrel, crate_A_big, weaponrack, tree_single_A/B,
+            trees_A_medium, rock_single_A/C/E, fence_wood_straight, hill_single_A,
+            mountain_A_grass_trees (merged into one file, meshopt simplify ratio 0.6 / error 1 %,
+            meshopt-compressed)
+
+A2. Kenney : Mini Characters — Kenney (www.kenney.nl)
+   Source : https://kenney.nl/assets/mini-characters (License.txt: "License: (Creative Commons Zero, CC0)")
+   Used   : media/models/herald.glb <- Models/GLB format/character-soldier.glb
+            (clips idle, walk, attack-melee-right, emote-no, die, emote-yes; meshopt-compressed)
+
+C. Poly Haven textures — CC0 (https://polyhaven.com/license)
+   Sparse Grass (Amal Kumar)          https://polyhaven.com/a/sparse_grass
+     -> media/textures/grass_diff.jpg, grass_nor.jpg, grass_rough.jpg (resized to 512 px)
+   Cobblestone Floor 08 (Rob Tuytel)  https://polyhaven.com/a/cobblestone_floor_08
+     -> media/textures/stone_diff.jpg, stone_nor.jpg (resized to 512 px)
+
+D. meshoptimizer decoder (bundled with three.js examples, meshopt_decoder.module.js) —
+   MIT License, Copyright (c) 2016-2025 Arseny Kapoulkine
+   https://github.com/zeux/meshoptimizer — the MIT text of section 1 applies with this
+   copyright line.
+
+Build-time tools (not shipped in the game): glTF-Transform (MIT, Don McCurdy,
+https://github.com/donmccurdy/glTF-Transform), meshoptimizer (MIT), sharp (Apache-2.0),
+FFmpeg (LGPL/GPL, used only offline to test audio conversion; no FFmpeg code is shipped).
+
+===============================================================================
+Merge Kingdoms v2.0 audio (public/media/audio/) — all CC0 1.0
+===============================================================================
+Converted with FFmpeg (silence trim, peak / loudness normalisation, AAC .m4a and Ogg Vorbis); no FFmpeg code is
+shipped. CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/ — attribution given as a courtesy.
+
+E. Kenney audio packs — Kenney (www.kenney.nl), License.txt in each pack: "License: (Creative Commons Zero, CC0)"
+   Impact Sounds   https://kenney.nl/assets/impact-sounds
+     impactMetal_medium_000-002 (infantry), impactMetal_heavy_000-002 (knight), impactWood_heavy_001-002 (cavalry),
+     impactWood_light_000-002 (archerHit), impactGlass_heavy_000-002 (mageBlast)
+   RPG Audio       https://kenney.nl/assets/rpg-audio
+     drawKnife1-3 (archerShot), handleCoins / handleCoins2 (coin)
+   Interface Sounds https://kenney.nl/assets/interface-sounds
+     glass_001-002 (mageCast), click_001 (click), error_004 (error), confirmation_002 (upgrade), maximize_006 (summon)
+   Music Jingles   https://kenney.nl/assets/music-jingles
+     Pizzicato jingles_PIZZI08 (victory), jingles_PIZZI04 (defeat), Hit jingles_HIT02 (warcry), jingles_HIT00 (drums)
+
+F. OpenGameArt.org background music (license: CC0 on each page)
+   media/audio/prep.ogg / prep.m4a     <- "Medieval: Market Day" (Loop_Market_Day_0.mp3) by RandomMind
+                                          https://opengameart.org/content/medieval-market-day
+   media/audio/battle.ogg / battle.m4a <- "Epic March Loop" (the_march_of_devils_dome_loop.wav) by eldritch-grim
+                                          https://opengameart.org/content/epic-march-loop
