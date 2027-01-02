@@ -1,0 +1,25 @@
+{
+ "versions": [
+  {
+   "id": "13_merge_kingdoms",
+   "n": 13,
+   "name": "Merge Kingdoms",
+   "date": "2026-12-16",
+   "changes": [
+    "이름이 Merge Kingdoms로 바뀌었어요.",
+    "왕국은 6개, 스테이지는 300개. 왕국 끝마다 거대한 왕이 나와요."
+   ],
+   "shape": "tall",
+   "episodes": [
+    "ep09"
+   ],
+   "url": "games/merge-kingdoms/13_merge_kingdoms/index.html?lang=ko"
+  }
+ ],
+ "video": {
+  "id": "Iw_RRYPRK9U",
+  "title": "왕이 너무 세서 몰래 약하게 만들었다",
+  "date": "2027-01-10",
+  "thumb": "img/video/Iw_RRYPRK9U.jpg"
+ }
+}
