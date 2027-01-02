@@ -1,0 +1,25 @@
+{
+ "versions": [
+  {
+   "id": "14_skills",
+   "n": 14,
+   "name": "스킬",
+   "date": "2026-12-22",
+   "changes": [
+    "버튼 하나로 쓰는 필살기가 생겼어요.",
+    "왕을 쓰러뜨리면 색종이가 터져요."
+   ],
+   "shape": "tall",
+   "episodes": [
+    "ep10"
+   ],
+   "url": "games/merge-kingdoms/14_skills/index.html?lang=ko"
+  }
+ ],
+ "video": {
+  "id": "ywRzTIKi5kU",
+  "title": "다 깨면 내가 왕",
+  "date": "2027-01-11",
+  "thumb": "img/video/ywRzTIKi5kU.jpg"
+ }
+}
