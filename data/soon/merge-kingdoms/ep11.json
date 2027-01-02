@@ -1,0 +1,25 @@
+{
+ "versions": [
+  {
+   "id": "15_latest",
+   "n": 15,
+   "name": "최신 버전",
+   "date": "2026-12-24",
+   "changes": [
+    "눈이 내리고 왕국 지도가 생겼어요.",
+    "병사를 누르면 인사해요."
+   ],
+   "shape": "tall",
+   "episodes": [
+    "ep11"
+   ],
+   "url": "games/merge-kingdoms/15_latest/index.html?lang=ko"
+  }
+ ],
+ "video": {
+  "id": "HpZtHI28NNQ",
+  "title": "AI가 하룻밤에 65번 고침",
+  "date": "2027-01-12",
+  "thumb": "img/video/HpZtHI28NNQ.jpg"
+ }
+}
